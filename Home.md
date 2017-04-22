@@ -29,4 +29,11 @@
 
 # Libraries
 
-* 
+* **ESP8266 HTTP_UPDATE** library **needs some patches**. Please check the "**Patches**" folder for the same.
+* **Adafruit GFX/ILI9341** libraries are supported. **A patch from the "Patches" folder needs to be taken if using these libraries** (a pull request has been raised for the same. Not yet integrated).
+* **TFT_eSPI** TFT library is currently used as it is faster.
+* **XPT2046_Touchscreen** 
+* **ArduinoJson**
+* **Blynk**
+* **RingBufCPP**
+* **NTPtimeESP** -> I had modified this library. This change has been integrated into the main repo.
