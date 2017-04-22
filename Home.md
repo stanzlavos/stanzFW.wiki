@@ -21,6 +21,7 @@
 * Binary/SPIFFS HTTP OTA
 * Debug logs via Telnet
 * Timers
+* NTP time sync
 * Framework for WiFi dependent features
 * Touch integration
 * TFT integration
