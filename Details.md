@@ -88,6 +88,19 @@
 * **If no BMP is specified, a default object is draw.**
 * Refer "setup_statusbar" in "ui_statusbar.cpp" for example creation code.
 
+### UI_BUTTON
+
+* An enhanced UI_OBJ object that acts as a button.
+* Refer ui_button.cpp/h for implementation details.
+* Can have three states : UP, DOWN and HOLD. Can have separate BMPs associated with each state. If no BMPs are provided, default fill colors are used to represent the object.
+* Drawing the object as per the state change will be taken care by the framework. The user just needs to set "on touch" handlers to define what needs to be done when the button is pressed.
+* Use the below API to set "on touch" handler. The set APIs are then called from the framework for touch events on the button.
+
+  `bool ui_button::set_on_touch_handler(event_type, on_touch_func_t);`
+
+   event_type      -> UP, DOWN or HOLD. Preferable use UP event to trigger functionality. That is, after a DOWN is triggered, only a subsequent UP on the same object triggers the actual functionality.
+   on_touch_func_t -> function to be triggered.
+
 * An actual page is divided into 3 sections : 
 
     * Statusbar
@@ -120,9 +133,14 @@
 * In ROW mode a sub-page can host up to 3 objects (so, total 9 objects per page). Expected object size is 128x48. The user just needs to add objects and the objects will be drawn properly as rows. Switching would be up/down.
 * In FREE mode a sub-page can host up to 9 objects (so, total 27 objects per page). It is the users responsibility to add objects of required dimensions and set correct co-ordinates. Switching would be left/right.
 * Page related utility APIs can be found in "utils_page.cpp/h"
+
 * Steps to add a page (_refer page_home.cpp/h or page_settings.cpp/h_): 
     * Add a new files   : "page_<name>.cpp/h"
     * Add a "setup API" : "setup_<name>_page()"
         * Use below API to create page object : 
 
-          `ui_page *get_new_page(uint8_t id, char *name, uint8_t flags = 0);` 
+          `ui_page *get_new_page(uint8_t id, char *name, uint8_t flags = 0);`
+
+          id    -> Page ID. Add and use from "page_id_t" enum defined in "ui_defs.h"
+          name  -> Page name. Will be displayed in Statusbar. Keep it short.
+          flags -> Add default toolbar objects.
