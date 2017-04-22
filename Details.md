@@ -71,10 +71,11 @@
 * All utility APIs (for UI related stuff as well as other functionalities) are in files starting with the name "utils_".
 * All UI framework related files start with a name "ui_".
 * All created pages (Home, Settings and future user defined pages) start with "page_".
-* Dimension of the various entities are defined in "ui_defs.h"
+* Dimension of the various entities are defined in "ui_defs.h".
 * Entry point for the UI(and touch) handling is in "utils_ui.cpp".
     * "setup_ui"  -> gets called during setup. Add custom page setup API calls to this.
     * "handle_ui" -> is part of the framework. No user intervention code needed here.
+* Not exactly memory optimized at the moment as UI elements are created once and stay for ever. This can be optimized though (at expense of some performance).
 
 ### UI_OBJ
 
@@ -83,7 +84,8 @@
 * A lot of APIs are available to add/change a lot of parameters.
 * BMPs can be added to objects which in turn gets drawn when the object appears on screen.
 * To save space and faster draws, only the color information from the BMPs are stored (in SPIFFS in the folder "ui").
-* Compile the code in the "BMPconvert" folder (I run this on my Raspberry Pi) and use the binary to convert the BMPs into "*.palette" files which can then be copied to SPIFFS and used directly.
+* Compile the code in the "**BMPconvert**" folder (I run this on my Raspberry Pi) and use the binary to convert the BMPs into "***.palette**" files which can then be copied to SPIFFS and used directly.
+* Refer "setup_statusbar" in "ui_statusbar.cpp" for example creation code.
 
 * A page is divided into 3 sections : 
 
@@ -98,4 +100,8 @@
 * "update_statusbar" -> Called from the UI framework.
 * The statusbar can have upto 4 objects from the left of the screen indicating the status of some feature (WiFi, Blynk currently)
 * Add new objects from "setup_statusbar"
+
+`bool add_obj(ui_obj *obj, status_func_t f=NULL);`
+
+* obj -> Object to be added. Expected object size is 16x16
 
