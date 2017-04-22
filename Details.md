@@ -105,7 +105,7 @@
 
 * Refer "**handle_flags**" API in ui_page.cpp or addition of settings button in "**page_home.cpp**" for usage.
 
-### UI_BUTTON
+### UI_POPUP
 
 * Generate a POPUP message.
 * Can have an OK/CANCEL button.
