@@ -6,7 +6,7 @@
 ## SPIFFS config file (_refer utils_config.cpp/h_)
 
 * Stored as s json file.
-* File location : "/data/config/config.json".
+* File location : "/config/config.json".
 * Please check the file to see the information currently stored.
 
 ## Blynk integration (_refer utils_blynk.cpp/h_)
@@ -68,6 +68,22 @@
 ## The UI framework
 
 * This is the main feature !!! The intention is to provide a set of APIs that can be used to easily create touch integrated UI with multiple pages.
+* All utility APIs (for UI related stuff as well as other functionalities) are in files starting with the name "utils_".
+* All UI framework related files start with a name "ui_".
+* All created pages (Home, Settings and future user defined pages) start with "page_".
+* Dimension of the various entities are defined in "ui_defs.h"
+* Entry point for the UI(and touch) handling is in "utils_ui.cpp".
+    * "setup_ui"  -> gets called during setup. Add custom page setup API calls to this.
+    * "handle_ui" -> is part of the framework. No user intervention code needed here.
+
+### UI_OBJ
+
+* This is the most basic UI object class.
+* Refer ui_obj.cpp/h for implementation details.
+* A lot of APIs are available to add/change a lot of parameters.
+* BMPs can be added to objects which in turn gets drawn when the object appears on screen.
+* To save space and faster draws, only the color information from the BMPs are stored (in SPIFFS in the folder "ui").
+* Compile the code in the "BMPconvert" folder (I run this on my Raspberry Pi) and use the binary to convert the BMPs into "*.palette" files which can then be copied to SPIFFS and used directly.
 
 * A page is divided into 3 sections : 
 
@@ -75,5 +91,11 @@
     * Toolbar
     * Work area
 
-### Statusbar
+### Statusbar (_refer ui_statusbar.cpp/h_)
+
 * Statusbar is a standalone entity. As in, it is not exactly considered part of the user defined "page".
+* "setup_statusbar"  -> Add user objects to the statusbar.
+* "update_statusbar" -> Called from the UI framework.
+* The statusbar can have upto 4 objects from the left of the screen indicating the status of some feature (WiFi, Blynk currently)
+* Add new objects from "setup_statusbar"
+
