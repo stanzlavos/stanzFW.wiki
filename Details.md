@@ -43,6 +43,11 @@
 
 * Refer "utils_wifi.cpp" for usage.
 
+## NTP time sync (_refer utils_ntp.cpp/h_)
+
+* Time is synced using NTP.
+* Change the server as required in "utils_ntp.cpp".
+
 ## Framework for WiFi dependent features (_refer utils_wifi.cpp/h_)
 
 * Use the below API to add wifi dependent functionalities : 
@@ -63,3 +68,10 @@
 ## The UI framework
 
 * This is the main feature !!! The intention is to provide a set of APIs that can be used to easily create touch integrated UI with multiple pages.
+
+* A page is divided into 3 sections : 
+
+    Statusbar
+    Toolbar
+    Work area
+
