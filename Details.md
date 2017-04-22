@@ -114,10 +114,10 @@
 * The statusbar can have upto 4 objects from the left of the screen indicating the status of some feature (WiFi, Blynk currently)
 * Add new objects from "setup_statusbar"
 
-`bool ui_statusbar::add_obj(ui_obj *obj, status_func_t f=NULL);`
+  `bool ui_statusbar::add_obj(ui_obj *obj, status_func_t f=NULL);`
 
-    * **obj** -> Object to be added. Expected object size is 16x16.
-    * **f**   -> A function that returns "bool" giving the status of the feature associated with the object.
+  * **obj** -> Object to be added. Expected object size is 16x16.
+  * **f**   -> A function that returns "bool" giving the status of the feature associated with the object.
 
 * The name of the page is shown at the center.
 * NTP synced time is shown at the right.
