@@ -72,6 +72,7 @@
 * All UI framework related files start with a name "ui_".
 * All created pages (Home, Settings and future user defined pages) start with "page_".
 * Dimension of the various entities are defined in "ui_defs.h".
+* BMP file information can be added to "ui_resources.h".
 * Entry point for the UI(and touch) handling is in "utils_ui.cpp".
     * "setup_ui"  -> gets called during setup. Add custom page setup API calls to this.
     * "handle_ui" -> is part of the framework. No user intervention code needed here.
@@ -101,7 +102,7 @@
    * **event_type**       -> UP, DOWN or HOLD. Preferable use UP event to trigger functionality. That is, after a DOWN is triggered, only a subsequent UP on the same object triggers the actual functionality.
    * **on_touch_func_t**  -> function to be triggered.
 
-* Refer "handle_flags" API in ui_page.cpp for usage.
+* Refer "handle_flags" API in ui_page.cpp or "page_home.cpp" for usage.
 
 ### Pages
 
@@ -129,7 +130,7 @@
 ### Page (_refer ui_page.cpp/h_)
 
 * Comprises of the Toolbar and the Work Area.
-* Objects can be added to the toolbar. Default toolbar objects (HOME button, Back button) can be added by passing appropriate flags at the time of page creation.
+* Objects can be added to the toolbar. Default toolbar objects (HOME button, Back button) can be added by passing appropriate flags at the time of page creation. HOME button moves control to the home page and BACK button moves control to the previous active page.
 * Work area is where the user defined buttons reside.
 * Work area can have up to three sub-pages. Switching between them is done by swiping on the touch screen. Arrows will be drawn on the screen if a page has multiple sub-pages.
 * Work area can be of 3 types : GRID, ROWS, FREE.
@@ -148,3 +149,14 @@
           id    -> Page ID. Add and use from "page_id_t" enum defined in "ui_defs.h"
           name  -> Page name. Will be displayed in Statusbar. Keep it short.
           flags -> Add default toolbar objects.
+
+        * Create buttons, add touch handlers and then add to work area. IDs to be used for objects should start from "ID_USER_START" in every page (to avoid clash with default objects such as the HOME button on the toolbar).
+
+          `bool ui_page::add_work_area_obj(ui_obj *obj)`
+        * Similarly add objects to Toolbar if required.
+
+    * Default touch handler is provided for the page. It can be overridden : 
+
+          `void ui_page::set_touch_handler(touch_func_t f)`
+
+    * Call the newly created "setup" API from "setup_ui" API in "utils_ui.cpp". 
