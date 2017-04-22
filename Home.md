@@ -16,6 +16,11 @@
 * Binary/SPIFFS HTTP OTA
 * Debug logs via Telnet
 * Timers
+* Framework for WiFi dependent features
 * Touch integration
 * TFT integration
 * UI/Touch as a framework so that new pages can be created easily
+
+# Libraries
+
+* 
