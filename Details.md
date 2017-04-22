@@ -26,8 +26,9 @@
 * Push updates to boards via the network.
 * Binary as well as the SPIFFS image can be updated.
 * In my deployment, I use a a Raspberry Pi to run an Apache server. A PHP script gets executed when the board checks for updates. If an update is found, image is pushed to the board.
-* A binary update is pushed if the version number on the board doesn't match with the one at the server or of the MD5 of the image on the board doesn't match with the MD5 of the image in the server. (Refer Libraries section in the Wiki home page)
+* A binary update is pushed if the version number on the board doesn't match with the one at the server or of the MD5 of the image on the board doesn't match with the MD5 of the image in the server.
 * The update script is present in the "UpdateScript" folder.
+* **Refer Libraries section in the Wiki home page**
 
 ## Debug logs (_refer utils_debug.cpp/h_)
 
