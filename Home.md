@@ -8,6 +8,14 @@
 * A programmable IR remote 
 * ...
 
-# Feature list + How To  
+# Feature list
 
-## sdfdsfsdf
+* SPIFFS Config file (for storing WiFi credentials, Blynk auth etc)
+* Blynk integration
+* Arduino OTA (using Arduino IDE)
+* Binary/SPIFFS HTTP OTA
+* Debug logs via Telnet
+* Timers
+* Touch integration
+* TFT integration
+* UI/Touch as a framework so that new pages can be created easily
