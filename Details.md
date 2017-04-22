@@ -58,3 +58,8 @@
 
 * Currently, the code is written for a TFT module that uses an ILI9341 TFT driver and XPT2046 touch controller.
 * Ideally, changes can be made to "utils_tft.cpp/h" and "utils_touch.cpp/h" to support other devices.
+* **Refer Libraries section in the Wiki home page**
+
+## The UI framework
+
+* This is the main feature !!! The intention is to provide a set of APIs that can be used to easily create touch integrated UI with multiple pages.
