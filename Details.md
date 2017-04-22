@@ -1,6 +1,6 @@
 # Feature details
 
-* Many of the functionalities below can be enabled/disabled by compiler flags in "config.h".
+* Some of the functionalities below can be enabled/disabled by compiler flags in "config.h".
 * The folder named "data" is what gets converted into the SPIFFS image.
 
 ## SPIFFS config file (_refer utils_config.cpp/h_)
