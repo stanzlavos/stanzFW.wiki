@@ -39,7 +39,7 @@
 * 6 Timer are currently available.
 * A framework has been added to schedule execution of user define APIs after an interval (one time or periodic).
 
-`**bool add_timer(timer_func_t func, void *arg, uint8_t intrvl, bool repeat);**`
+`bool add_timer(timer_func_t func, void *arg, uint8_t intrvl, bool repeat);`
 
 * Refer "**utils_wifi.cpp**" for usage.
 
@@ -52,7 +52,7 @@
 
 * Use the below API to add wifi dependent functionalities : 
 
-`**bool add_wifi_dependent_func(wifi_func_t on_cncted, wifi_func_t on_discnctd, wifi_func_t wifi_handler);**`
+`bool add_wifi_dependent_func(wifi_func_t on_cncted, wifi_func_t on_discnctd, wifi_func_t wifi_handler);`
 
 * **on_cncted**    -> gets executed when WiFi gets connected
 * **on_discnctd**  -> gets executed when WiFi gets disconnected
@@ -98,7 +98,7 @@
 * Drawing the object as per the state change will be taken care by the framework. The user just needs to set "on touch" handlers to define what needs to be done when the button is pressed.
 * Use the below API to set "on touch" handler. The set APIs are then called from the framework for touch events on the button.
 
-  `**bool ui_button::set_on_touch_handler(event_type, on_touch_func_t);**`
+  `bool ui_button::set_on_touch_handler(event_type, on_touch_func_t);`
 
    * **event_type**       -> **T_UP**, **T_DOWN **or **T_HOLD**. Preferable use UP event to trigger functionality. That is, after a DOWN is triggered, only a subsequent UP on the same object triggers the actual functionality.
    * **on_touch_func_t**  -> function to be triggered.
@@ -120,7 +120,7 @@
 * The statusbar can have upto 4 objects from the left of the screen indicating the status of some feature (WiFi, Blynk currently)
 * Add new objects from "setup_statusbar"
 
-  `**bool ui_statusbar::add_obj(ui_obj *obj, status_func_t f=NULL);**`
+  `bool ui_statusbar::add_obj(ui_obj *obj, status_func_t f=NULL);`
 
   * **obj** -> Object to be added. Expected object size is **16x16**.
   * **f**   -> A function that returns "bool" giving the status of the feature associated with the object.
@@ -145,7 +145,7 @@
     * Add a "setup API" : "setup_**<name>**_page()"
         * Use below API to create page object : 
 
-          `**ui_page *get_new_page(uint8_t id, char *name, uint8_t flags = 0);**`
+          `ui_page *get_new_page(uint8_t id, char *name, uint8_t flags = 0);`
 
           * **id**    -> Page ID. Add and use from "page_id_t" enum defined in "ui_defs.h"
           * **name**  -> Page name. Will be displayed in Statusbar. Keep it short.
@@ -153,12 +153,12 @@
 
         * Create buttons, add touch handlers and then add to work area. IDs to be used for objects should start from "**ID_USER_START**" in every page (to avoid clash with default objects such as the HOME button on the toolbar).
 
-          `**bool ui_page::add_work_area_obj(ui_obj *obj)**`
+          `bool ui_page::add_work_area_obj(ui_obj *obj)`
 
         * Similarly add objects to Toolbar if required.
 
     * Default touch handler is provided for the page. It can be overridden : 
 
-          `**void ui_page::set_touch_handler(touch_func_t f)**`
+          `void ui_page::set_touch_handler(touch_func_t f)`
 
     * Call the newly created "setup" API from "**setup_ui**" API in "**utils_ui.cpp**". 
