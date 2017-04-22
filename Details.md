@@ -41,3 +41,19 @@
 `bool add_timer(timer_func_t func, void *arg, uint8_t intrvl, bool repeat);`
 
 * Refer "utils_wifi.cpp" for usage.
+
+## Framework for WiFi dependent features (_refer utils_wifi.cpp/h_)
+
+* Use the below API to add wifi dependent functionalities : 
+
+`bool add_wifi_dependent_func(wifi_func_t on_cncted, wifi_func_t on_discnctd, wifi_func_t wifi_handler);`
+
+* on_cncted    -> gets executed when WiFi gets connected
+* on_discnctd  -> gets executed when WiFi gets disconnected
+* wifi_handler -> gets executed from the main loop
+* Refer "stanzFW.ino" for usage.
+
+## Touch/TFT
+
+* Currently, the code is written for a TFT module that uses an ILI9341 TFT driver and XPT2046 touch controller.
+* Ideally, changes can be made to "utils_tft.cpp/h" and "utils_touch.cpp/h" to support other devices.
