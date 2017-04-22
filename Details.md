@@ -105,6 +105,11 @@
 
 * Refer "**handle_flags**" API in ui_page.cpp or addition of settings button in "**page_home.cpp**" for usage.
 
+### UI_BUTTON
+
+* Generate a POPUP message.
+* Can have an OK/CANCEL button.
+
 ### Pages
 
 * An actual page is divided into 3 sections : 
