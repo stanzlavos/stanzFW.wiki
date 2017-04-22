@@ -85,13 +85,13 @@
 * BMPs can be added to objects which in turn gets drawn when the object appears on screen.
 * To save space and faster draws, only the color information from the BMPs are stored (in SPIFFS in the folder "ui").
 * Compile the code in the "**BMPconvert**" folder (I run this on my Raspberry Pi) and use the binary to convert the BMPs into "***.palette**" files which can then be copied to SPIFFS and used directly.
+* **If no BMP is specified, a default object is draw.**
 * Refer "setup_statusbar" in "ui_statusbar.cpp" for example creation code.
 
-* A page is divided into 3 sections : 
+* An actual page is divided into 3 sections : 
 
     * Statusbar
-    * Toolbar
-    * Work area
+    * User page (Toolbar + Work area)
 
 ### Statusbar (_refer ui_statusbar.cpp/h_)
 
@@ -108,3 +108,21 @@
 
 * The name of the page is shown at the center.
 * NTP synced time is shown at the right.
+
+### Page (_refer ui_page.cpp/h_)
+
+* Comprises of the Toolbar and the Work Area.
+* Objects can be added to the toolbar. Default toolbar objects (HOME button, Back button) can be added by passing appropriate flags at the time of page creation.
+* Work area is where the user defined buttons reside.
+* Work area can have up to three sub-pages. Switching between them is done by swiping on the touch screen. Arrows will be drawn on the screen if a page has multiple sub-pages.
+* Work area can be of 3 types : GRID, ROWS, FREE.
+* In GRID mode a sub-page can host up to 9 objects (so, total 27 objects per page). Expected object size is 48x48. The user just needs to add objects and the objects will be drawn properly as a grid. Switching would be left/right.
+* In ROW mode a sub-page can host up to 3 objects (so, total 9 objects per page). Expected object size is 128x48. The user just needs to add objects and the objects will be drawn properly as rows. Switching would be up/down.
+* In FREE mode a sub-page can host up to 9 objects (so, total 27 objects per page). It is the users responsibility to add objects of required dimensions and set correct co-ordinates. Switching would be left/right.
+* Page related utility APIs can be found in "utils_page.cpp/h"
+* Steps to add a page (_refer page_home.cpp/h or page_settings.cpp/h_): 
+    * Add a new files   : "page_<name>.cpp/h"
+    * Add a "setup API" : "setup_<name>_page()"
+        * Use below API to create page object : 
+
+          `ui_page *get_new_page(uint8_t id, char *name, uint8_t flags = 0);` 
