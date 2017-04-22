@@ -33,7 +33,8 @@
 
 * Debug logs can be put to : 1) Serial console 2) Telnet 3) TFT
 
-## Timers
+## Timers (_refer utils_timer.cpp/h_)
 
 * 6 Timer are currently available.
-* A framework has been added 
+* A framework has been added to schedule execution of user define APIs after an interval (one time or periodic).
+`bool add_timer(timer_func_t func, void *arg, uint8_t intrvl, bool repeat);`
