@@ -98,8 +98,12 @@
 
   `bool ui_button::set_on_touch_handler(event_type, on_touch_func_t);`
 
-   * **event_type**      -> UP, DOWN or HOLD. Preferable use UP event to trigger functionality. That is, after a DOWN is triggered, only a subsequent UP on the same object triggers the actual functionality.
-   * **on_touch_func_t** -> function to be triggered.
+   * **event_type**       -> UP, DOWN or HOLD. Preferable use UP event to trigger functionality. That is, after a DOWN is triggered, only a subsequent UP on the same object triggers the actual functionality.
+   * **on_touch_func_t**  -> function to be triggered.
+
+* Refer "handle_flags" API in ui_page.cpp for usage.
+
+### Pages
 
 * An actual page is divided into 3 sections : 
 
