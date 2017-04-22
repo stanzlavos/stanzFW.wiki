@@ -54,9 +54,9 @@
 
 `bool add_wifi_dependent_func(wifi_func_t on_cncted, wifi_func_t on_discnctd, wifi_func_t wifi_handler);`
 
-* on_cncted    -> gets executed when WiFi gets connected
-* on_discnctd  -> gets executed when WiFi gets disconnected
-* wifi_handler -> gets executed from the main loop
+* **on_cncted**    -> gets executed when WiFi gets connected
+* **on_discnctd**  -> gets executed when WiFi gets disconnected
+* **wifi_handler** -> gets executed from the main loop
 * Refer "stanzFW.ino" for usage.
 
 ## Touch/TFT
@@ -98,8 +98,8 @@
 
   `bool ui_button::set_on_touch_handler(event_type, on_touch_func_t);`
 
-   * event_type      -> UP, DOWN or HOLD. Preferable use UP event to trigger functionality. That is, after a DOWN is triggered, only a subsequent UP on the same object triggers the actual functionality.
-   * on_touch_func_t -> function to be triggered.
+   * **event_type**      -> UP, DOWN or HOLD. Preferable use UP event to trigger functionality. That is, after a DOWN is triggered, only a subsequent UP on the same object triggers the actual functionality.
+   * **on_touch_func_t** -> function to be triggered.
 
 * An actual page is divided into 3 sections : 
 
@@ -116,8 +116,8 @@
 
 `bool ui_statusbar::add_obj(ui_obj *obj, status_func_t f=NULL);`
 
-    * obj -> Object to be added. Expected object size is 16x16
-    * f   -> A function that returns "bool" giving the status of the feature associated with the object.
+    * **obj** -> Object to be added. Expected object size is 16x16.
+    * **f**   -> A function that returns "bool" giving the status of the feature associated with the object.
 
 * The name of the page is shown at the center.
 * NTP synced time is shown at the right.
