@@ -75,3 +75,5 @@
     * Toolbar
     * Work area
 
+### Statusbar
+* Statusbar is a standalone entity. As in, it is not exactly considered part of the user defined "page".
