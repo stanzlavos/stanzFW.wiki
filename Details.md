@@ -71,9 +71,7 @@
 
 * A page is divided into 3 sections : 
 
-    Statusbar
-
-    Toolbar
-
-    Work area
+    * Statusbar
+    * Toolbar
+    * Work area
 
