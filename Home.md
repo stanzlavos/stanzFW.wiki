@@ -1,4 +1,4 @@
-# Activities planned :    
+# Activities planned     
 
 * Text boxes
 * On-screen keyboard
@@ -6,3 +6,8 @@
 * Adafruit IO integration
 * Fauxmo integration
 * A programmable IR remote 
+* ...
+
+# Feature list + How To  
+
+## sdfdsfsdf
