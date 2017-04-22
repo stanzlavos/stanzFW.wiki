@@ -1,3 +1,10 @@
+* I will be working on this project as and when I get time. :) There are definitely many more activities planned.
+* I will try to add a video showing the capabilities at the earliest.
+* I am not sure how fast I will be able to respond to issues, but I definitely will.
+* You can always support me by making contributions : 
+
+[Support Me !!!](https://www.paypal.me/stanzlavos)
+
 # Activities planned     
 
 * Text boxes
