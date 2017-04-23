@@ -39,7 +39,13 @@
 * 6 Timer are currently available.
 * A framework has been added to schedule execution of user define APIs after an interval (one time or periodic).
 
-`bool add_timer(timer_func_t func, void *arg, uint8_t intrvl, bool repeat);`
+  `bool add_timer(timer_func_t func, void *arg, uint8_t intrvl, bool repeat, uint16_t repeat_cnt);`
+
+  func        -> The function to be scheduled
+  arg         -> Argument to be passed to the function
+  intrvl      -> Schedule interval
+  repeat      -> Set to true if API call needs to be repeated more than once
+  repeat_cnt  -> The number of times the function needs to be scheduled. Default value is 0 (repeat forever)
 
 * Refer "**utils_wifi.cpp**" for usage.
 
