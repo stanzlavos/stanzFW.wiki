@@ -114,7 +114,34 @@
 ### UI_POPUP
 
 * Generate a POPUP message.
-* Can have an OK/CANCEL button. These can be added
+* Can have an OK/CANCEL button. These can be added when creating the popup.
+* If OK/CANCEL buttons are not added, a time interval needs to be set which determines how long the popup is on screen.
+* On touch handler needs to be added by the user if OK/CANCEL buttons are added. **User needs to call "popup_destroy"** within these handlers to ensure that the popup is destroyed.
+* APIs : 
+
+  `void popup_set(char *msg, uint8_t flags = 0);`
+
+  * **msg**    -> Message to be displayed.
+  * **flags**  -> A bitfield that determines what buttons are added. Use POPUP_OK, POPUP_CANCEL, (POPUP_OK | POPUP_CANCEL) or leave empty. If empty (no buttons are added), "timer_val" needs to be set.
+
+  `void popup_set_on_touch_handler(uint8_t obj_mask, event_type type, on_touch_func_t f);`
+
+  * **obj_mask**   -> The object for which touch handler is being added (OK or CANCEL).
+  * **type**       -> Touch event type (T_UP, T_DOWN, T_HOLD).
+  * **f**          -> Handler function.
+  * Please refer "UI_BUTTON" section.
+
+  `void popup_set_timer(uint8_t timer_val);`
+
+  * **timer_val**  -> Period for which the popup remains on screen
+
+  `bool popup_launch(void);`
+
+  * After setting up the popup, launch it.
+
+  'void popup_destroy(void);'
+
+  * Destroy the popup. **This needs to be called explicitly from user defined OK/CANCEL button touch handler to close the popup**
 
 ### Pages
 
