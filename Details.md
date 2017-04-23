@@ -114,7 +114,7 @@
 ### UI_POPUP
 
 * Generate a POPUP message.
-* Can have an OK/CANCEL button.
+* Can have an OK/CANCEL button. These can be added
 
 ### Pages
 
