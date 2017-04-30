@@ -54,7 +54,7 @@ komfort-zone
 
 ILI9341		ESP8266			XPT2046
 =======================================================
-<p>SDD/MISO<pre> </pre>⇔<pre> </pre>D6<pre> </pre>⇔<pre> </pre>T_DO</p>
+<p>SDD/MISO &nbsp ⇔ &nbsp D6 &nbsp ⇔ &nbsp T_DO </p>
 LED		⇔	3.3V
 SCK		⇔	D5		⇔	T_CLK
 SDI/MOSI	⇔	D7		⇔	T_DIN
