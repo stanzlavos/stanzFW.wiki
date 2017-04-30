@@ -52,7 +52,7 @@ komfort-zone
 
 # Connections for ILI8341/XPT2046
 
-ILI9341 &emsp;&emsp; ESP8266 &emsp;&emsp; XPT2046
+ILI9341 &emsp;&emsp;ESP8266 &emsp;&emsp; XPT2046
 =======================================================
 <p>SDD/MISO &emsp;&emsp; ⇔ &emsp;&emsp; D6 &emsp;&emsp; ⇔ &emsp;&emsp; T_DO</p>
 LED		⇔	3.3V
