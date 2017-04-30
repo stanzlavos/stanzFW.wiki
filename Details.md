@@ -200,3 +200,8 @@
           `void ui_page::set_touch_handler(touch_func_t f)`
 
     * Call the newly created "setup" API from "**setup_ui**" API in "**utils_ui.cpp**". 
+    * To launch the page, say as a result of a button press from the Home page, call the API : 
+          
+          `void launch_next_page(uint8_t id)`
+
+      where "id" is the ID of the page.   
