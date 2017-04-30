@@ -54,7 +54,7 @@ komfort-zone
 
 `ILI9341		ESP8266			XPT2046`
 =======================================================
-`SDD/MISO	⇔	D6		⇔	T_DO`
+`SDD/MISO	              ⇔	D6		⇔	T_DO`
 
 `LED		⇔	3.3V`
 SCK		⇔	D5		⇔	T_CLK
