@@ -55,8 +55,8 @@ komfort-zone
 ILI9341 &emsp;&emsp;ESP8266 &emsp;&emsp; XPT2046
 =======================================================
 <p>SDD/MISO &emsp;&emsp;&nbsp; ⇔ &emsp;&emsp;&nbsp; D6 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ⇔ &emsp;&emsp;&emsp; T_DO</p>
-<p>LED&emsp;&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;3.3V</p>
-<p>SCK&emsp;&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;D5&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;⇔	T_CLK</p>
+<p>LED&emsp;&emsp;&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;3.3V</p>
+<p>SCK&emsp;&emsp;&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;D5&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;⇔	T_CLK</p>
 <p>SDI/MOSI&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;D7&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;⇔	T_DIN</p>
 <p>DC/RS&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;D1</p>
 <p>RESET&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;3.3V</p>
