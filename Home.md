@@ -65,3 +65,5 @@ ILI9341 &emsp;&emsp;ESP8266 &emsp;&emsp; XPT2046
 <p>GND-----------------------GND</p>
 <p>VCC------------------------3.3V</p>
 <p>----------------------------D8------------------------------T_CS</p>
+
+![](https://drive.google.com/drive/folders/0B9rMvCKYgt1TYmxSZUNsaVBRSkE)
