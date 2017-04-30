@@ -66,3 +66,4 @@ ILI9341 &emsp;&emsp;ESP8266 &emsp;&emsp; XPT2046
 <p>VCC------------------------3.3V</p>
 <p>----------------------------D8------------------------------T_CS</p>
 
+![](https://github.com/stanzlavos/stanzFW/blob/master/Connections/Connection.jpg)
