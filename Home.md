@@ -54,13 +54,14 @@ komfort-zone
 
 ILI9341 &emsp;&emsp;ESP8266 &emsp;&emsp; XPT2046
 =======================================================
-<p>SDD/MISO &emsp;&emsp;&nbsp; ⇔ &emsp;&emsp;&nbsp; D6 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; ⇔ &emsp;&emsp;&emsp; T_DO</p>
-<p>LED&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;&nbsp;⇔&emsp;&emsp;&nbsp;3.3V</p>
-<p>SCK&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;&nbsp;⇔&emsp;&emsp;&nbsp;D5&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;⇔	T_CLK</p>
-<p>SDI/MOSI&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;D7&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;⇔	T_DIN</p>
-<p>DC/RS&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;D1</p>
-<p>RESET&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;3.3V</p>
-<p>CS&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;D2</p>				
-<p>GND&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;GND</p>
-<p>VCC&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&nbsp;3.3V</p>
-</p>&emsp;&emsp;&nbsp;D8&emsp;&emsp;&nbsp;⇔&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;T_CS</p>
+
+SDD/MISO----------------D6----------------------T_DO
+LED			⇔	3.3V
+SCK			⇔	D5			⇔	T_CLK
+SDI/MOSI	⇔	D7			⇔	T_DIN
+DC/RS		⇔	D1
+RESET		⇔	3.3V
+CS			⇔	D2				
+GND			⇔	GND
+VCC			⇔	3.3V
+				D8			⇔	T_CS
