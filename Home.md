@@ -37,3 +37,30 @@
 * **Blynk**
 * **RingBufCPP**
 * **NTPtimeESP** -> I had modified this library. This change has been integrated into the main repo.
+
+# UI Resource
+
+Most of the images used are taken from findicons.com. I had downloaded a lot if icons. Below are a few people/group whose work was useful (I hope I have not missed out anyone) : 
+
+Kara & Andrew McCarthy
+Bill Lee
+Asher
+Chris Cronje
+Jack Cai
+designdeck.co.uk
+komfort-zone 
+
+# Connections for ILI8341/XPT2046
+
+**ILI9341			ESP8266			XPT2046**
+**=======================================================**
+SDD/MISO	⇔	D6		⇔	T_DO
+LED		⇔	3.3V
+SCK		⇔	D5		⇔	T_CLK
+SDI/MOSI	⇔	D7		⇔	T_DIN
+DC/RS		⇔	D1
+RESET		⇔	3.3V
+CS		⇔	D2				
+GND		⇔	GND
+VCC		⇔	3.3V
+			D8		⇔	T_CS
