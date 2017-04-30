@@ -42,13 +42,7 @@
 
 Most of the images used are taken from findicons.com. I had downloaded a lot if icons. Below are a few people/group whose work was useful (I hope I have not missed out anyone) : 
 
-Kara & Andrew McCarthy
-Bill Lee
-Asher
-Chris Cronje
-Jack Cai
-designdeck.co.uk
-komfort-zone 
+Kara & Andrew McCarthy, Bill Lee, Asher, Chris Cronje, Jack Cai, designdeck.co.uk, komfort-zone 
 
 # Connections for ILI8341/XPT2046
 
