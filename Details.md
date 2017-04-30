@@ -93,7 +93,7 @@
 * BMPs can be added to objects which in turn gets drawn when the object appears on screen.
 * To save space and faster draws, only the color information from the BMPs are stored (in SPIFFS in the folder "ui").
 * Compile the code in the "**BMPconvert**" folder (I run this on my Raspberry Pi) and use the binary to convert the BMPs into "***.palette**" files which can then be copied to SPIFFS and used directly.
-* **If no BMP is specified, a default object is draw.**
+* **If no BMP is specified, a default object is drawn.**
 * Refer "**setup_statusbar**" in "**ui_statusbar.cpp**" for example creation code.
 
 ### UI_BUTTON
